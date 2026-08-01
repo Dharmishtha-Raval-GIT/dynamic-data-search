@@ -1,0 +1,401 @@
+/**
+ * All of the CSS for your public-facing functionality should be
+ * included in this file.ddsp-
+ */
+ /* CSS Start of Search shortcode */
+input#ddsp-input-btn {
+    margin-bottom: 0;
+    height: 38px;
+    font-size: 14px;
+    padding-left: 23px;
+    box-shadow: none;
+    border-color: var(--ddsp-button-bg);
+    border-radius: 26px;
+    color: var(--ddsp-button-bg);
+    background-color: #ffffff;
+    width: -webkit-fill-available;
+}
+input#ddsp-input-btn:focus, .ddsp-cus-search-tmp-bar:focus {
+    outline: none;
+    border-color: var(--ddsp-button-hover);
+}
+
+.ddsp-search_input {position: relative;}
+
+.ddsp-search_input a {
+    position: absolute;
+    top: 7px;
+    right: 10px;
+    letter-spacing: -0.ddsp-07px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none !important;
+}
+
+/* AJAX Search Results Dropdown */
+.ddsp-search_result {
+    background: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.ddsp-08);
+    margin-top: 5px;
+    border-radius: 30px;
+    padding: 10px;
+    z-index: 9999;
+    width: -webkit-fill-available;
+}
+.ddsp-def-search_result{
+    background: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.ddsp-08);
+    margin-top: 5px;
+    border-radius: 30px;
+    padding: 10px;
+    z-index: 9999;
+    width: -webkit-fill-available;
+}
+
+.ddsp-search-item a:hover {
+    color: var(--ddsp-button-hover);
+}
+
+/* "View All Results" button */
+.ddsp-view-all-wrap {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.ddsp-view-all-btn, .ddsp-load-more-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: var(--ddsp-button-bg);
+    color: var(--ddsp-button-text);
+    border-radius: 4px;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+    font-family: 'Manrope';
+}
+
+.ddsp-view-all-btn:hover, .ddsp-load-more-btn:hover {
+    background: var(--ddsp-button-hover);
+    color: var(--ddsp-button-text) !important;
+}
+.ddsp-search_bar {
+    position: relative;
+    max-width: 100%;
+    background-color: #ffffff;
+    border-radius: 26px;
+}
+
+/* Global Container for Search Page */
+.ddsp-search-page {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+/* Search Page Title */
+.ddsp-search-header h1 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 30px;
+}
+
+.ddsp-search-header strong {
+    color: var(--ddsp-button-bg);
+}
+
+/* Search Bar Styling for Default Page */
+.ddsp-search-bar form {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 8px 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.ddsp-05);
+    margin-bottom: 30px;
+}
+
+.ddsp-search-bar input[type="text"] {
+    flex: 1;
+    border: none;
+    font-size: 16px;
+    padding: 10px;
+    outline: none;
+    background: transparent;
+}
+
+/* Each search category group (posts, pages, products, categories, etc) */
+.ddsp-search-group {
+    /* margin-bottom: 40px; */
+    padding: 15px 20px 10px 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.ddsp-05);
+}
+
+.ddsp-search-group h4 {
+    margin-bottom: 15px;
+    font-size: 25px;
+    font-weight: 600;
+    border-left: 4px solid var(--ddsp-button-bg);
+    padding-left: 10px;
+}
+
+/* Category/Taxonomy results list */
+.ddsp-search-group ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ddsp-search-group ul li {
+    margin-bottom: 10px;
+}
+
+.ddsp-search-group ul li a {
+    color: unset;
+    text-decoration: none !important;
+    transition: 0.ddsp-3s ease;
+}
+
+.ddsp-search-group ul li a:hover, .ddsp-exerpt-content a:hover {
+    color: var(--ddsp-button-hover);
+    text-decoration: none !important;
+}
+
+/* Grid layout for posts/products */
+.ddsp-search-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.ddsp-search-card {
+    background: var(--ddsp-grid-bg);
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.ddsp-08);
+    overflow: hidden;
+    transition: transform 0.ddsp-3s ease;
+}
+
+.ddsp-search-card:hover {
+    transform: translateY(-5px);
+}
+
+.ddsp-search-thumb img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.ddsp-search-content {
+    padding: 15px;
+}
+
+.ddsp-search-content h2 a {
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none !important;
+}
+
+.ddsp-search-content p {
+    color: #666;
+    margin-top: 8px;
+}
+
+/* Highlighted keyword (mark tag) */
+.ddsp-search-group mark {
+    background: #ffeb3b;
+    color: #000;
+    border-radius: 3px;
+}
+
+/* Fix Footer Overlap & Empty Space Issue */
+.ddsp-search-page + footer {
+    margin-top: 50px;
+}
+
+.ddsp-exerpt-content{
+    font-size: 14px;
+}
+h1.ddsp-headings strong {
+    font-size: 20px;
+}
+/* Mobile Responsive */
+@media(max-width:768px) {
+    .ddsp-search-page {
+        padding: 0 10px;
+    }
+    .ddsp-search-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+    .ddsp-search-bar input {
+        font-size: 14px;
+    }
+    .ddsp-exerpt-content{
+        font-size: 14px;
+    }
+    .ddsp-load-more-wrap {
+        text-align: center !important;
+    }
+}
+
+.ddsp-search_input form .ddsp-cus-search-tmp-bar{
+    position: relative;
+    margin-bottom: 0;
+    height: 38px;
+    font-size: 14px;
+    padding-left: 23px;
+    box-shadow: none;
+    border-color: var(--ddsp-button-bg);
+    border-radius: 26px;
+    color: var(--ddsp-button-bg);
+    background-color: #ffffff;
+    width: -webkit-fill-available;
+}
+
+.ddsp-load-more-wrap {
+    text-align: left;
+    margin-top: 20px;
+}
+
+
+button.ddsp-load-more-btn{
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 16px;
+}
+.ddsp-load-more-btn:hover{
+    border: none;
+}
+
+.ddsp-search-group h4{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.ddsp-search-group h6{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.ddsp-search-list {
+    padding-left: 15px;
+}
+.ddsp-search-grid {
+    margin-top: 15px;
+}
+.ddsp-search-content h2 {
+    margin-top: -15px;
+    margin-bottom: 0px;
+}
+.ddsp-hide{
+    display: none;
+}
+.ddsp-search_result p{
+    margin: 0;
+}
+.ddsp-exerpt-content a{
+    text-decoration: none !important;
+}
+.ddsp-search-content h2 a:hover{
+    color: var(--ddsp-button-hover);
+}
+.ddsp-headings{
+    color: var(--ddsp-font-color) ;
+}
+a .ddsp-headings:hover{
+    color: var(--ddsp-button-bg);
+}
+
+/* Button & Icon Styling */
+.ddsp-search_input a{
+    /* background: var(--ddsp-button-bg); */
+    /* color: var(--ddsp-button-text); */
+    color: var(--ddsp-button-bg);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    position: absolute !important;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+/* SVG icon inherits current text color */
+.ddsp-icon-search path,
+.ddsp-icon-close path {
+    fill: var(--ddsp-button-bg);
+}
+
+.ddsp-icon-search, .ddsp-icon-close{
+    height: 100%;
+    width: 100%;
+}
+
+/* Hover effect uses dynamic hover color */
+/* .ddsp-search_input a:hover {
+    background: var(--ddsp-button-hover);
+    color: var(--ddsp-button-text) !important;
+} */
+
+.ddsp-item-border{
+    border-bottom: 1px solid #D9D9D9;
+}
+.ddsp-item-border p{
+    padding-bottom: 10px;
+}
+.ddsp-btn-align{
+    text-align: left;
+}
+/* Arrow icon at right end of each list item */
+/* Make entire line clickable */
+.ddsp-search-item > a {
+    display: block;
+    position: relative;
+    padding-right: 28px;
+    color: inherit; /* keep text color consistent */
+    text-decoration: none !important;
+}
+
+/* Arrow icon (dynamic color + bigger + clickable) */
+/* Arrow icon (dynamic color + bigger + clickable) */
+.ddsp-search-item > a::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 6%;
+    height: 25px;
+    transform: translateY(-50%);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25px 25px;
+
+    /* default color from your variable */
+    background-color: var(--ddsp-button-bg);
+
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' stroke='black' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M7 7h10v10'/%3E%3C/svg%3E");
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: right;
+
+    transition: background-color 0.3s ease; /* smooth hover */
+}
+
+/* 🔥 Hover color (uses CSS variable) */
+.ddsp-search-item > a:hover::after {
+    background-color: var(--ddsp-button-hover);
+}
+
+/* ddsp-search-item ddsp-item-border */
+
+.ddsp-search_result:empty {
+    display: none !important;
+}

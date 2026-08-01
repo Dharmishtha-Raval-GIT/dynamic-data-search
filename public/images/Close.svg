@@ -1,0 +1,7 @@
+<svg id="Close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+  <circle id="Ellipse_2494" data-name="Ellipse 2494" cx="11" cy="11" r="11" fill="#006937"/>
+  <g id="Group_135725" data-name="Group 135725" transform="translate(11 3.571) rotate(45)">
+    <line id="Line_1066" data-name="Line 1066" y2="11.553" transform="translate(5.776)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1"/>
+    <line id="Line_1067" data-name="Line 1067" y2="11.553" transform="translate(11.553 5.776) rotate(90)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1"/>
+  </g>
+</svg>
